@@ -3,9 +3,7 @@
 
 Writes the competition entry (a practical AI workflow formula for
 automating daily Solana market research and alerting) to
-/output/entry.txt. The text is a fixed, deterministic string: no
-network, no randomness, no environment input, so every run produces
-byte-identical output.
+/output/entry.txt. The entry text is fixed: nothing is fetched, nothing is random, and no environment value feeds into it, so each run writes exactly the same bytes.
 """
 
 import os
