@@ -16,7 +16,7 @@ ENTRY = (
     "2) SCORE 0-100: liquidity ≥$50k, 24h vol ≥$100k, "
     "holders +5%/day, dev-sell <10%. "
     "3) RANK: GPT-4o-mini ranks top 5 via strict JSON schema; "
-    "drop rugs (mint/freeze authority on). "
+    "mint/freeze on: risk flag; verify. "
     "4) ALERT Telegram: score ≥70 or SOL ±5%/1h; "
     "dedup mint+signal 6h, max 5/day, quiet 00:00-06:00 UTC "
     "unless SOL ±10%. "
